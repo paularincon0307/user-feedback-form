@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Feedback Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-container">
+    <section class="form-card" id="form-section">
+      <h1>User Feedback Form</h1>
+      <p class="intro-text">Please share your feedback with us.</p>
+
+      <form id="feedback-form">
+        <div class="form-group">
+          <label for="user-name">Name</label>
+          <input 
+            type="text" 
+            id="user-name" 
+            name="userName" 
+            data-tooltip="Enter your full name."
+          />
+          <small class="validation-message" id="name-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="user-email">Email</label>
+          <input 
+            type="email" 
+            id="user-email" 
+            name="userEmail" 
+            data-tooltip="Enter a valid email address."
+          />
+          <small class="validation-message" id="email-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="user-comments">Comments</label>
+          <textarea 
+            id="user-comments" 
+            name="userComments" 
+            rows="5" 
+            data-tooltip="Write your feedback or suggestions here."
+          ></textarea>
+          <p id="char-count">Characters: 0</p>
+          <small class="validation-message" id="comments-error"></small>
+        </div>
+
+        <button type="submit">Submit Feedback</button>
+      </form>
+
+      <div id="tooltip" class="tooltip hidden"></div>
+    </section>
+
+    <section class="feedback-section">
+      <h2>Submitted Feedback</h2>
+      <div id="feedback-display"></div>
+    </section>
+  </main>
+
+  <script src="cp_1.js"></script>
+</body>
+</html>
